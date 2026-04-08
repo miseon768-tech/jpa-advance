@@ -1,0 +1,22 @@
+package com.example.bootcamp.jpaadvance;
+
+import com.example.bootcamp.jpaadvance.repository.FoodRepository;
+import com.example.bootcamp.jpaadvance.repository.OrderRepository;
+import com.example.bootcamp.jpaadvance.repository.UserRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.transaction.annotation.Transactional;
+
+@Transactional
+@SpringBootTest
+public class OrderTest {
+
+    @Autowired
+    UserRepository userRepository;
+    @Autowired
+    FoodRepository foodRepository;
+    @Autowired
+    OrderRepository orderRepository;
+
+
+}
