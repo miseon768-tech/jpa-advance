@@ -1,6 +1,6 @@
 package com.example.bootcamp.springresttemplateclient.naver.service;
 
-import com.example.bootcamp.springresttemplateclient.ItemDto;
+import com.example.bootcamp.springresttemplateclient.dto.ItemDto;
 import lombok.extern.slf4j.Slf4j;
 import org.json.JSONArray;
 import org.json.JSONObject;

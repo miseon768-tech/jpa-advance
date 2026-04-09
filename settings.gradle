@@ -1,0 +1,6 @@
+rootProject.name = 'spring-advanced-2'
+
+include 'jpa-advance'
+include 'spring-resttemplate-client'
+include 'spring-resttemplate-server'
+

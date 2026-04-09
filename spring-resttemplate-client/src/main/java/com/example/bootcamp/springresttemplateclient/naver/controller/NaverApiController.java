@@ -1,7 +1,7 @@
 package com.example.bootcamp.springresttemplateclient.naver.controller;
 
 
-import com.example.bootcamp.springresttemplateclient.ItemDto;
+import com.example.bootcamp.springresttemplateclient.dto.ItemDto;
 import com.example.bootcamp.springresttemplateclient.naver.service.NaverApiService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
